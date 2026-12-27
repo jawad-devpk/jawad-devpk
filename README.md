@@ -13,11 +13,21 @@
 
 ## 🚀 About Me
 
-I'm **Jawad Ahmad**, a full stack web developer based in Lahore, Pakistan. I build web applications with **React.js, Node.js and Express.js**, from the forms people fill out to the APIs and databases behind them.
+I'm **Jawad Ahmad**, a **Full Stack Software Engineer** based in Lahore, Pakistan, with **1 year of hands-on experience** in designing, developing, and maintaining modern, responsive web applications.
 
-I've built tools for managing student enrollment, shopping carts and online orders. I use **Redux Toolkit** to manage frontend state and build **REST APIs** with input validation, authentication and role-based access.
+I specialize in **MERN Stack development**, building interactive user interfaces, developing RESTful APIs, and integrating frontend and backend systems. My technical skill set also includes **Angular, Next.js, TypeScript, PHP, Laravel, WordPress, and MySQL**.
 
-I'm expanding my frontend skills with **Angular and Next.js** and exploring **WordPress, PHP, Laravel and MySQL** for content management and backend development.
+I have experience developing e-commerce and management applications, implementing authentication, role-based access control, database integration, and efficient data management.
+
+- 💻 **Full Stack Development** — MERN & MEAN Stack
+- 🎨 **Frontend** — React.js, Next.js, Angular, Redux Toolkit & Tailwind CSS
+- ⚙️ **Backend** — Node.js, Express.js, PHP, Laravel & REST APIs
+- 🗄️ **Databases** — MongoDB, PostgreSQL, MySQL & MS SQL Server
+- 🌐 **CMS Development** — WordPress
+- 🚀 **Exploring** — AI-powered applications and automation
+- 🤝 **Open to** — Full-time opportunities, freelance projects & collaborations
+
+I'm passionate about solving real-world problems, writing clean and maintainable code, and building software that delivers meaningful user experiences.
 
 ## 🛠️ Tech Stack
 
@@ -90,6 +100,8 @@ I'm expanding my frontend skills with **Angular and Next.js** and exploring **Wo
 
 ---
 
+---
+
 <h2 align="center">📬 Let's Connect</h2>
 
 <p align="center">
@@ -99,16 +111,14 @@ I'm expanding my frontend skills with **Angular and Next.js** and exploring **Wo
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jawad-ahmad-060459407/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/>
   </a>
   <a href="https://jawadahmad-dev-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-EA4335?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge" alt="Portfolio"/>
   </a>
   <a href="https://github.com/jawad-devpk">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2252,100:FF9500&height=120&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2252,100:FF9500&height=60&section=footer" alt="Footer"/>
