@@ -88,3 +88,27 @@ I'm expanding my frontend skills with **Angular and Next.js** and exploring **Wo
   <a href="https://github.com/jawad-devpk?tab=overview"><img src="https://streak-stats.demolab.com/?user=jawad-devpk&amp;theme=tokyonight&amp;hide_border=true" alt="Jawad Ahmad's GitHub contribution streak" /></a>
 </p>
 
+---
+
+<h2 align="center">📬 Let's Connect</h2>
+
+<p align="center">
+  I'm open to collaboration, freelance projects, and new opportunities.
+  Let's build something great together!
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jawad-ahmad-060459407/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://jawadahmad-dev-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-EA4335?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://github.com/jawad-devpk">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2252,100:FF9500&height=120&section=footer" alt="Footer"/>
