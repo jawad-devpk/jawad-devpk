@@ -1,32 +1,90 @@
-![Jawad Ahmad — Full Stack Web Developer | MERN & PERN | React.js, Next.js, TypeScript, Node.js, MongoDB and PostgreSQL](./intro.svg)
+![Jawad Ahmad | Full Stack Web Developer (MERN / MEAN)](./intro.svg)
 
 <p align="center">
-  <strong>Lahore, Pakistan</strong> · <a href="https://github.com/jawad-devpk?tab=repositories">Browse my repositories</a>
+  📍 Lahore, Pakistan &nbsp;|&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=jawad-devpk&amp;label=Profile%20views&amp;color=087db5&amp;style=flat" alt="Profile views for jawad-devpk" />
 </p>
 
-## About me
+<p align="center">
+  <img alt="Open to Work" src="https://img.shields.io/badge/Open_to_Work-348500?style=for-the-badge" />
+  <img alt="Available for Freelance" src="https://img.shields.io/badge/Available_for_Freelance-802acc?style=for-the-badge" />
+  <img alt="Actively Building" src="https://img.shields.io/badge/Actively_Building-cc580e?style=for-the-badge" />
+</p>
 
-I'm Jawad, a full stack developer and Web Developer Intern at TechXaro. I work on React interfaces, Node.js APIs and database-backed applications. My projects explore how people sign in, manage records and interact with content on the web.
+## 🚀 About Me
 
-## Tech stack
+I'm **Jawad Ahmad**, a full stack web developer based in Lahore, Pakistan. I build web applications with **React.js, Node.js and Express.js**, from the forms people fill out to the APIs and databases behind them.
 
-| Area | Technologies |
-| --- | --- |
-| Languages | ![JavaScript and TypeScript](https://skillicons.dev/icons?i=js,ts) JavaScript · TypeScript |
-| Frontend | ![React, Next.js, HTML, CSS and Bootstrap](https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap) React.js · Next.js · HTML · CSS · Bootstrap |
-| Backend | ![Node.js and Express](https://skillicons.dev/icons?i=nodejs,express) Node.js · Express.js · REST APIs |
-| Databases | ![MongoDB, PostgreSQL and MySQL](https://skillicons.dev/icons?i=mongodb,postgres,mysql) MongoDB · PostgreSQL · MySQL |
-| Tools | ![Git and GitHub](https://skillicons.dev/icons?i=git,github) Git · GitHub |
+I've built tools for managing student enrollment, shopping carts and online orders. I use **Redux Toolkit** to manage frontend state and build **REST APIs** with input validation, authentication and role-based access.
 
-## Selected projects
+I'm expanding my frontend skills with **Angular and Next.js** and exploring **WordPress, PHP, Laravel and MySQL** for content management and backend development.
 
-| Project | Focus |
-| --- | --- |
-| [Social Media App](https://github.com/jawad-devpk/social-media-app) | Social features in JavaScript |
-| [Authentication System](https://github.com/jawad-devpk/auth-system-project) | User authentication |
-| [Users & Posts](https://github.com/jawad-devpk/js-jsonplaceholder-user-posts-app) | Fetching users and posts from the JSONPlaceholder API |
-| [JavaScript CRUD](https://github.com/jawad-devpk/javascript-dom-projects-crud-operation) | Creating, reading, updating and deleting records in the browser |
+## 🛠️ Tech Stack
 
-## GitHub activity
+<h4 align="center">💻 Programming Languages</h4>
 
-[![Jawad's GitHub streak](https://streak-stats.demolab.com/?user=jawad-devpk&theme=tokyonight&hide_border=true)](https://github.com/jawad-devpk)
+<p align="center">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2563aa?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" />
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-555994?style=for-the-badge&amp;logo=php&amp;logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-295a78?style=for-the-badge" />
+</p>
+
+<h4 align="center">🌐 Frontend Development</h4>
+
+<p align="center">
+  <img alt="React.js" src="https://img.shields.io/badge/React.js-20232a?style=for-the-badge&amp;logo=react&amp;logoColor=61dafb" />
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-bf003f?style=for-the-badge&amp;logo=angular&amp;logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" />
+  <img alt="Redux Toolkit" src="https://img.shields.io/badge/Redux_Toolkit-6941a5?style=for-the-badge&amp;logo=redux&amp;logoColor=white" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-c5411b?style=for-the-badge&amp;logo=html5&amp;logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-165c9c?style=for-the-badge&amp;logo=css&amp;logoColor=white" />
+</p>
+
+<h4 align="center">🎨 UI & Styling</h4>
+
+<p align="center">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-075875?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" />
+  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-6931bd?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white" />
+  <img alt="Material UI" src="https://img.shields.io/badge/Material_UI-095fae?style=for-the-badge&amp;logo=mui&amp;logoColor=white" />
+</p>
+
+<h4 align="center">⚙️ Backend Development</h4>
+
+<p align="center">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-307634?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" />
+  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-222222?style=for-the-badge&amp;logo=express&amp;logoColor=white" />
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-c92e28?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" />
+  <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-086d76?style=for-the-badge" />
+</p>
+
+<h4 align="center">📝 Content Management</h4>
+
+<p align="center">
+  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-17688d?style=for-the-badge&amp;logo=wordpress&amp;logoColor=white" />
+</p>
+
+<h4 align="center">🗄️ Databases</h4>
+
+<p align="center">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-227444?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-345e92?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-266384?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" />
+  <img alt="MS SQL Server" src="https://img.shields.io/badge/MS_SQL_Server-992e3b?style=for-the-badge" />
+</p>
+
+<h4 align="center">🛠️ Development Tools</h4>
+
+<p align="center">
+  <img alt="Git" src="https://img.shields.io/badge/Git-c43b21?style=for-the-badge&amp;logo=git&amp;logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-202633?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-0066ad?style=for-the-badge" />
+  <img alt="Visual Studio" src="https://img.shields.io/badge/Visual_Studio-694395?style=for-the-badge" />
+</p>
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/jawad-devpk?tab=overview"><img src="https://streak-stats.demolab.com/?user=jawad-devpk&amp;theme=tokyonight&amp;hide_border=true" alt="Jawad Ahmad's GitHub contribution streak" /></a>
+</p>
+
