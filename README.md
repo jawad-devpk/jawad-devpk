@@ -13,21 +13,11 @@
 
 ## 🚀 About Me
 
-I'm **Jawad Ahmad**, a **Full Stack Software Engineer** based in Lahore, Pakistan, with **1 year of hands-on experience** in designing, developing, and maintaining modern, responsive web applications.
+I'm **Jawad Ahmad**, a **Full Stack Software Engineer** based in Lahore, Pakistan, with **1 year of hands-on experience** in building modern, responsive, and scalable web applications.
 
-I specialize in **MERN Stack development**, building interactive user interfaces, developing RESTful APIs, and integrating frontend and backend systems. My technical skill set also includes **Angular, Next.js, TypeScript, PHP, Laravel, WordPress, and MySQL**.
+I enjoy transforming ideas into functional digital solutions, with a strong focus on clean architecture, maintainable code, performance, and exceptional user experiences.
 
-I have experience developing e-commerce and management applications, implementing authentication, role-based access control, database integration, and efficient data management.
-
-- 💻 **Full Stack Development** — MERN & MEAN Stack
-- 🎨 **Frontend** — React.js, Next.js, Angular, Redux Toolkit & Tailwind CSS
-- ⚙️ **Backend** — Node.js, Express.js, PHP, Laravel & REST APIs
-- 🗄️ **Databases** — MongoDB, PostgreSQL, MySQL & MS SQL Server
-- 🌐 **CMS Development** — WordPress
-- 🚀 **Exploring** — AI-powered applications and automation
-- 🤝 **Open to** — Full-time opportunities, freelance projects & collaborations
-
-I'm passionate about solving real-world problems, writing clean and maintainable code, and building software that delivers meaningful user experiences.
+I'm passionate about continuous learning, exploring emerging technologies, and collaborating with talented teams to build software that solves real-world problems.
 
 ## 🛠️ Tech Stack
 
@@ -121,4 +111,4 @@ I'm passionate about solving real-world problems, writing clean and maintainable
   </a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2252,100:FF9500&height=60&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2252,50:AA4935,100:CC8800&height=90&section=footer&animation=twinkling" alt="Animated Footer"/>
