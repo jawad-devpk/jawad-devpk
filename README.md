@@ -1,4 +1,4 @@
-![Jawad Ahmad | Full Stack Web Developer (MERN / MEAN)](./intro.svg)
+[![Jawad Ahmad | Full Stack Software Engineer (MERN / MEAN)](./intro.svg)](https://raw.githubusercontent.com/jawad-devpk/jawad-devpk/main/intro.svg)
 
 <p align="center">
   📍 Lahore, Pakistan &nbsp;|&nbsp;
